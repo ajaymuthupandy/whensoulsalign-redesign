@@ -1,0 +1,18 @@
+{
+  "site": "whensoulsalign",
+  "originalUrl": "https://www.whensoulsalign.com",
+  "originalDomain": "whensoulsalign.com",
+  "siteType": "single-page",
+  "industry": "holistic mentorship / kundalini yoga",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Century Gothic", "allowed": ["Century Gothic"], "maxFamilies": 1 },
+  "colours": { "brand": ["#D7AC67", "#D8CDC3"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "solid": true, "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": true, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#11 Dark Luxury", "supporting": ["#39 Parallax Layering", "#16 3D / Spatial UI"], "layout": ["#62 Asymmetric Grid Design", "#65 Immersive Full-Screen UI"], "interaction": ["#72 Scroll-Triggered Animation Design", "image flip variations (hover Y-flip cards, X-flip swap stage, strip/venetian flip, coin flip portraits)", "mouse-depth 3D hero"] },
+  "notes": ["2026-12-11: user asked the hero to stay until its spiral completes one full turn (hero pin only)", "User asked for 3D parallax + image flip animations + scroll triggers (2026-12-11)"]
+}
