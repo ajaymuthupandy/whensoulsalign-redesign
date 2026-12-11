@@ -43,3 +43,6 @@ qa/
 
 # logs
 *.log
+
+.vercel
+.env*
